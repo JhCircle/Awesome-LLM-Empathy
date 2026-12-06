@@ -16,7 +16,18 @@
 
 > 📢 This list is **actively maintained**, and community contributions are always appreciated!  
 > Feel free to [open a pull request](https://github.com/JhCircle/Awesome-LLM-Empathy/pulls) if you find any relevant papers.
-- 🎉 `2026-01`: **Excited to share that our work, [_Kardia-R1_](https://arxiv.org/abs/2512.01282), has been accepted at WWW 2026!** 
+- 🎉 `2026-01`: **Excited to share that our work, [_Kardia-R1_](https://arxiv.org/abs/2512.01282), has been accepted at WWW 2026!** Kardia-R1 enhances empathetic dialogue through psychology-inspired reasoning and RL-driven response generation. 
+      <details>
+      <summary><strong>🖼️ Click to view our Kardia-R1 Poster (WWW 2026)</strong></summary>
+      <br>
+      <div align="center">
+        <em>RL-driven reasoning for empathetic dialogue</em><br><br>
+        <img src="assets/poster/Kardia_R1_poster.png" alt="Kardia-R1 Poster" width="60%">
+        <br><br>
+        <a href="assets/poster/Kardia_R1_poster.png" target="_blank">📄 Download PNG</a>
+      </div>
+      <br>
+    </details>
 - 🎉 `2025-12`: **Our paper [_Kardia-R1_](https://arxiv.org/abs/2512.01282) was released on arxiv, check it now!!** 
   > - 🔧 Code: https://github.com/JhCircle/Kardia-R1
   > - 📊 Dataset: https://huggingface.co/datasets/Jhcircle/KadiaBench
