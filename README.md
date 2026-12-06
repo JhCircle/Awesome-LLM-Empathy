@@ -327,11 +327,12 @@ If you're interested in empathetic dialogue, you're welcome to take a look at ou
     year = "2025"
 }
 
-@article{yuan2025kardia,
-  title={Kardia-R1: Unleashing LLMs to Reason toward Understanding and Empathy for Emotional Support via Rubric-as-Judge Reinforcement Learning},
+@inproceedings{yuan2026kardia,
+  title={Kardia-r1: Unleashing llms to reason toward understanding and empathy for emotional support via rubric-as-judge reinforcement learning},
   author={Yuan, Jiahao and Cui, Zhiqing and Wang, Hanqing and Gao, Yuansheng and Zhou, Yucheng and Naseem, Usman},
-  journal={arXiv preprint arXiv:2512.01282},
-  year={2025}
+  booktitle={Proceedings of the ACM Web Conference 2026},
+  pages={9230--9240},
+  year={2026}
 }
 ```
 
