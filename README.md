@@ -108,6 +108,9 @@ Whether you're a researcher, developer, or enthusiast, this is your go-to hub fo
 
 7. **CoMAE: A Multi-factor Hierarchical Framework for Empathetic Response Generation.**  
     *Chujie Zheng, Yong Liu, Wei Chen, Yongcai Leng, Minlie Huang.* [[abs](https://arxiv.org/abs/2105.08316)], ACL 2021
+
+8. **Position: LLMs Should Incorporate Explicit Mechanisms for Human Empathy.**<br>
+   *Xiaoxing You, Qiang Huang, Jun Yu.* [[abs](https://arxiv.org/abs/2604.10557)], ICML 2026 [[code](https://github.com/youxiaoxing/LLM_Empathy)]
 ---
 
 ### 🗣️ Empathetic Dialogue Systems
